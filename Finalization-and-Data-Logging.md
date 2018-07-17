@@ -1,7 +1,7 @@
 This section is dedicated to describing how the simulator wraps everything up and outputs all the information desired to the console and output files. 
  - The end of the simulation is an event scheduled at the beginning of the simulator in the following line:
 ```
-   	schedule(getId(), SimSettings.getInstance().getSimulationTime(), STOP_SIMULATION);
+   schedule(getId(), SimSettings.getInstance().getSimulationTime(), STOP_SIMULATION);
 ```
 which schedules the STOP_SIMULATION event once the total time assigned for the simulator has elapsed. This triggers 
 ```CloudSim.terminateSimulation();```
