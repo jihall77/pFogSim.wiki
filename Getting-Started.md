@@ -30,7 +30,7 @@
 		- Will output to console
 		- It is the same file given by EdgeCloudSim with some additions
 		- pFogSim/sim_results/ite(#) directory should exist at time of run (or run with appropriate permissions)
-                - If running on CentOS, make sure you have javafx within your path.
+###### If running on **CentOS**, make sure you have javafx within your path.
 ## **Creating Custom Scenarios**
  - Customizable Files: 
  	- Change DataInterpreter to fit data sets into XML formats
