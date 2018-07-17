@@ -1,1 +1,1 @@
-Temp
+Go Through the steps the simulator takes before running the tasks and time starts rolling
